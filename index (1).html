@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>carla ramirez, founding product designer</title>
+<meta name="description" content="Carla Ramirez is a founding product designer in Seattle. Work for Sumble, The Zebra, Marble and Honeydew.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:title" content="carla ramirez, founding product designer">
+<meta property="og:image" content="https://bybiri.co/v2_orgsT.jpg">
+<style>html{margin:0}body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* layout: identity rail pinned left (who / what / where / teams / links, always in view); the right column is either the work masonry or one case study. neutral page so the ui is the only color. single light theme by choice. */
+:root{
+  --bg:#ffffff; --ink:#141416; --mute:#85868c; --line:#e8e9ec; --plate:#eceef1; --edge:#d6d8dd;
+  --sans:"Inter Tight",system-ui,-apple-system,sans-serif;
+  --serif:"Instrument Serif",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --g:clamp(16px,1.5vw,22px);
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:400 15px/21px var(--sans);letter-spacing:-.006em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.mono{font:400 11px/18px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.page{display:grid;grid-template-columns:minmax(260px,24%) minmax(0,1fr);gap:calc(var(--g)*2);padding-inline:var(--g);max-width:1800px;margin-inline:auto}
+
+.rail{position:sticky;top:env(safe-area-inset-top,0px);align-self:start;display:flex;flex-direction:column;gap:30px;padding-block:var(--g)}
+.id{display:flex;flex-direction:column;gap:1px;font-weight:500}
+.id span{color:var(--mute);font-weight:400}
+.bio{max-width:30em}
+.bio u{text-decoration:none;color:var(--mute)}
+.lists{display:grid;grid-template-columns:auto 1fr;column-gap:calc(var(--g)*2);row-gap:var(--g)}.lists li{white-space:nowrap}
+.lists .mono{margin-bottom:8px}
+.lists ul{padding:0}.lists li{list-style:none}
+.lists em{font:400 10px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-left:6px;white-space:nowrap}
+.lk{text-decoration:underline dotted;text-decoration-color:var(--mute);text-decoration-thickness:1px;text-underline-offset:4px}
+.lk::after{content:"↗";font-size:.62em;vertical-align:.7em;margin-left:2px;color:var(--mute);line-height:0}
+.lk:hover{text-decoration-style:solid;text-decoration-color:var(--ink)}
+
+.col{padding-block:var(--g) 64px;min-width:0}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--g);align-items:start}
+.wcol{display:flex;flex-direction:column;min-width:0}
+.tile{min-width:0;max-width:100%;break-inside:avoid;margin-bottom:26px;display:block;cursor:pointer}
+.plate{background:var(--plate);overflow:hidden;border-radius:8px;box-shadow:0 0 0 1px var(--edge)}
+.plate img{display:block;width:100%}
+.ui{padding:7% 0 0 7%}
+.ui img{width:118%;max-width:none;border-radius:8px 0 0 0;box-shadow:0 0 0 1px rgba(20,20,15,.06),0 18px 50px -22px rgba(20,20,15,.3)}
+.ui.fit{padding:7% 7% 0}.ui.fit img{width:100%;border-radius:8px 8px 0 0}
+.tile>a{display:block}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px}
+.ctl button,.arrw .row button{font:400 11px/18px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);background:var(--plate);border:0;border-radius:6px;padding:4px 9px;cursor:pointer}
+.ctl button:hover,.arrw .row button:hover{background:var(--edge)}
+.work.arr .tile{opacity:1!important}
+.arrw .adj{padding:0}
+#arrbox{display:grid;gap:8px;margin-top:8px}
+#arrbox code{font:400 12px/18px var(--mono);overflow-wrap:anywhere}
+.arrw .row{display:flex;gap:6px}
+.vid{aspect-ratio:4/3.1;position:relative}
+.vid video,.vid img{display:block;width:100%;height:100%;object-fit:cover;transform-origin:center;pointer-events:none}
+.vid img{object-position:top;-webkit-user-drag:none;user-select:none}
+.vid.editing{cursor:grab;outline:1px dashed var(--mute);outline-offset:3px;touch-action:none}
+.adj,.panel button{font:400 11px/18px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute);background:none;border:0;padding:6px 0 0;cursor:pointer}
+.adj:hover,.panel button:hover{color:var(--ink)}
+.panel{display:grid;gap:10px;margin-top:8px;padding:12px;background:var(--plate);border-radius:8px}
+.panel label{display:grid;grid-template-columns:9.5em minmax(0,1fr);align-items:center;gap:10px}
+.panel label.chk{display:flex;gap:8px}
+.panel input[type=range]{width:100%;accent-color:var(--ink)}
+.panel input[type=checkbox]{accent-color:var(--ink)}
+.panel .row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.panel code{font:400 12px/18px var(--mono);color:var(--ink);min-width:0;overflow-wrap:anywhere}
+.panel .row button{padding:0}
+.duo{position:relative;overflow:hidden}
+.duo>img{display:block;width:100%}
+.duo>.mob,.hero .duo>.mob{position:absolute;right:5%;top:13%;width:25%;border-radius:clamp(8px,1.4vw,22px) clamp(8px,1.4vw,22px) 0 0;box-shadow:0 0 0 1px var(--edge),0 24px 60px -18px rgba(20,20,30,.35)}
+.hero .duo{border-radius:8px 8px 0 0;box-shadow:0 0 0 1px rgba(20,20,15,.06),0 30px 90px -30px rgba(20,20,15,.35)}
+.hero .duo>img:first-child{border-radius:0;box-shadow:none}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:9px}
+.cap b{font-weight:500;display:block}
+.cap>div{min-width:0}
+.cap .m{text-align:right;flex:0 1 auto;max-width:55%;min-width:0}
+.tile{transition:opacity .18s ease}
+@media(hover:hover){.work:has(.tile>a:hover) .tile:not(:has(>a:hover)){opacity:.8}}
+@media(prefers-reduced-motion:reduce){.tile,.col{transition:none}}
+
+.take{position:fixed;inset:0;z-index:10;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .22s ease,visibility 0s .22s}
+.take.on{opacity:1;visibility:visible;transition:opacity .28s ease}
+.tbar{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:calc(10px + env(safe-area-inset-top,0px)) var(--g) 10px;background:var(--bg)}
+.tbar a:first-child{font-weight:500}
+.tbar .mid{color:var(--mute);text-align:center;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tbar .mid b{color:var(--ink);font-weight:400}
+.x{justify-self:end;font:inherit;color:inherit;background:var(--plate);border:0;border-radius:999px;padding:6px 14px;cursor:pointer}
+.x:hover{background:var(--line)}
+.hero{background:var(--plate);padding:clamp(24px,5vw,80px) clamp(16px,9vw,160px) 0;overflow:hidden}
+.hero img{display:block;width:100%;border-radius:8px 8px 0 0;box-shadow:0 0 0 1px rgba(20,20,15,.06),0 30px 90px -30px rgba(20,20,15,.35)}
+.hero.flat{padding:0}.hero.flat img{border-radius:0;box-shadow:none}
+.hero video{display:block;width:100%}
+.tin{padding-inline:var(--g)}
+.intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g);padding-block:20px 28px}
+.intro>div:first-child{grid-column:span 2}
+.intro h1{font:inherit;font-weight:500}
+.intro .ip{grid-column:span 10}.intro p{margin:0;text-wrap:pretty}.intro p+p{margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g);padding-block:14px clamp(32px,4vw,56px);border-top:1px solid var(--line)}
+.facts .nums{grid-column:span 4;display:flex;flex-wrap:wrap;gap:14px 32px}
+.facts .f{grid-column:span 2;min-width:0;overflow-wrap:anywhere}
+.facts .mono{margin-bottom:5px}
+.nums b{display:block;font-weight:500}
+.nums span{color:var(--mute)}
+.shots{display:flex;flex-direction:column;gap:clamp(28px,4vw,56px)}
+.shots figure{margin:0}
+.shots .plate{border-radius:8px}
+.shots .ui{padding:5% 9% 0}.shots .ui img{width:100%;border-radius:8px 8px 0 0}
+.shots figcaption{padding-top:10px}
+.shots video{display:block;width:100%}
+.sec{padding-top:clamp(40px,5vw,72px)}
+.sec:first-of-type{padding-top:0}
+.sech{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g);padding-block:14px 16px;border-top:1px solid var(--line)}
+.sech h2{grid-column:span 4;font:inherit;font-weight:500}
+.pm{display:block;margin-top:10px;color:var(--ink)}
+.pm b{font-weight:500}
+.pm em{font:400 10px var(--mono);letter-spacing:.07em;text-transform:uppercase;font-style:normal;color:var(--mute);border:1px dashed var(--mute);border-radius:5px;padding:1px 6px;margin-left:8px}
+.ba{position:relative;cursor:ew-resize;user-select:none;touch-action:pan-y}.ba img{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}.ba img:first-child{position:relative;height:auto}.ba .top{clip-path:inset(0 0 0 var(--p))}.ba .bab{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:var(--ink)}.ba .bak{position:absolute;top:50%;left:var(--p);width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--edge),0 1px 4px rgba(0,0,0,.12)}.ba .bal{position:absolute;top:12px;background:rgba(255,255,255,.92);border-radius:5px;padding:3px 7px;box-shadow:0 0 0 1px var(--edge)}.ba .l{left:12px}.ba .r{right:12px}
+.seg{display:inline-flex;gap:2px;padding:3px;border-radius:8px;background:var(--plate);margin-bottom:12px}.seg button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--mute);background:none;border:0;border-radius:6px;padding:5px 12px;cursor:pointer}.seg button.on{background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--edge)}.proto{position:relative;aspect-ratio:1982/1078;overflow:hidden}.proto .ps,.proto .sheet{position:absolute;inset:0;width:100%;height:100%;display:none}.proto[data-scr=slack] .ps-slack,.proto[data-scr=api] .ps-api,.proto[data-scr=mcp] .ps-mcp,.proto[data-scr=sheet] .ps-slack{display:block}.proto[data-scr=sheet] .sheet{display:block;animation:shin .28s ease}@keyframes shin{from{opacity:0}to{opacity:1}}.proto .m-side{position:absolute;left:0;top:0;width:3.03%;height:100%}.proto .m-head{position:absolute;left:3.03%;top:0;width:96.97%;height:15.77%}.proto .m-body{position:absolute;left:3.03%;right:0;top:15.77%;bottom:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}.proto .m-body img{display:block;width:100%}.proto .hs{position:absolute;background:none;border:0;padding:0;cursor:pointer;display:none;border-radius:6px;z-index:2}.proto .hs:hover{background:rgba(0,166,62,.08)}.proto .phint{position:absolute;right:10px;bottom:10px;z-index:3;background:rgba(255,255,255,.92);border-radius:5px;padding:3px 7px;box-shadow:0 0 0 1px var(--edge);pointer-events:none}
+.shots .blurb{padding-top:14px;color:var(--mute);text-wrap:pretty}
+.sech .ph{grid-column:span 2;justify-self:end;align-self:start;border:1px dashed var(--mute);border-radius:6px;padding:3px 8px}
+.secnav{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:14px}
+.lk2{text-decoration:underline dotted;text-decoration-color:var(--mute);text-decoration-thickness:1px;text-underline-offset:4px}
+.lk2:hover{text-decoration-style:solid;text-decoration-color:var(--ink)}
+.next{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-block:clamp(40px,5vw,72px) 24px;padding-top:14px;border-top:1px solid var(--line)}
+.next b{font-weight:500}
+.next:hover b{color:var(--mute)}
+@media(max-width:860px){.sech h2{grid-column:1/-1}.intro>div:first-child,.intro .ip,.facts .nums{grid-column:1/-1}.facts .f{grid-column:span 6}.tbar{grid-template-columns:1fr auto}.tbar .mid{display:none}}
+
+
+@media(max-width:860px){
+  .page{grid-template-columns:minmax(0,1fr);gap:8px}
+  .rail{position:static;gap:24px}
+}
+@media(max-width:520px){.work{display:flex;flex-direction:column;gap:0}.wcol{display:contents}}
+.adjb,.panel,.arrw,.ctl{display:none!important}
+</style>
+
+<div class="page">
+  <aside class="rail">
+    <div class="id"><a href="#work">carla ramirez</a><span>founding product designer</span><span>seattle, wa</span></div>
+    <p class="bio">three-time founding designer. i set how a product looks, moves and reads from day one, then build the system that keeps it that way. now at <a class="lk" href="https://sumble.com">sumble</a>, i own the product end to end, from research to the front-end code i ship myself. before that i was the first design hire at <a class="lk" href="https://www.thezebra.com/about/press-awards/the-zebra-acquires-marble-insurance-management-platform/">marble</a>, which was later acquired by <a class="lk" href="https://www.thezebra.com">the zebra</a>.</p>
+    <div class="lists">
+      <div>
+        <div class="mono">teams</div>
+        <ul><li><a class="lk" href="https://sumble.com">sumble</a></li><li><a class="lk" href="https://www.thezebra.com">the zebra</a></li><li><a class="lk" href="https://www.thezebra.com/about/press-awards/the-zebra-acquires-marble-insurance-management-platform/">marble</a></li><li>naos</li><li>packed</li><li><a class="lk" href="https://www.solostove.com">solo stove</a></li></ul>
+      </div>
+      <div>
+        <div class="mono">links</div>
+        <ul><li><a class="lk" href="https://linkedin.com/in/carlavramirez">linkedin</a></li><li><a class="lk" href="https://instagram.com/biriramz">instagram</a></li><li style="overflow-wrap:anywhere">carlaoswins@gmail.com</li></ul>
+      </div>
+    </div>
+    <div class="arrw"><button class="adj mono" id="arrb" type="button" aria-expanded="false">rearrange work</button>
+      <div id="arrbox" hidden><code id="ordt"></code><div class="row"><button class="mono" id="ordc" type="button">copy order</button><button class="mono" id="ordr" type="button">reset</button></div></div></div>
+  </aside>
+  <main class="col" id="col"></main>
+</div>
+<div class="take" id="take" aria-hidden="true"></div>
+
+<script>
+const IMG={"hpV": "v2_hpV4.mp4", "hpP": "v2_hpP4.jpg", "chV": "v2_chV.mp4", "chP": "v2_chP.jpg", "vsApp": "v2_vsApp.jpg", "vsSeo": "v2_vsSeo.jpg", "vsZem": "v2_vsZem.jpg", "vsSem": "v2_vsSem.jpg", "vsCr": "v2_vsCr.jpg", "mbMk": "v2_mbMk2.jpg", "cnB_slack": "v2_cnB_slack.jpg", "cnB_api": "v2_cnB_api.jpg", "cnB_mcp": "v2_cnB_mcp.jpg", "cnA_slack": "v2_cnA_slack.jpg", "cnA_api": "v2_cnA_api.jpg", "cnA_mcp": "v2_cnA_mcp.jpg", "cnA_sheet": "v2_cnA_sheet.jpg", "cnP_head": "v2_cnP_head.jpg", "cnP_side": "v2_cnP_side.jpg", "cnP_body": "v2_cnP_body.jpg", "evB1": "v2_evB1.jpg", "evA1": "v2_evA1.jpg", "evB2": "v2_evB2.jpg", "evA2": "v2_evA2.jpg", "admOld": "v2_admOld.jpg", "admNew": "v2_admNew.jpg", "admV": "v2_admV.mp4", "admP": "v2_admP.jpg", "crV": "v2_crV.mp4", "crP": "v2_crP.jpg", "up": "v2_up.jpg", "orgsT": "v2_orgsT.jpg", "payT": "v2_payT.jpg", "hdT": "v2_hdT2.jpg", "mbT": "v2_mbT.jpg", "mb_shop": "v2_mb_shop.jpg", "mb_ai": "v2_mb_ai.jpg", "zebD": "v2_zebD.jpg", "zeb8": "v2_zeb8.jpg", "zebW": "v2_zebW.jpg", "hdD": "v2_hdD.jpg", "upV": "v2_upV.mp4", "upP": "v2_upP.jpg", "s_orgs": "v2_s_orgs.jpg", "s_lists": "v2_s_lists.jpg", "s_acct": "v2_s_acct.jpg", "s_jobs": "v2_s_jobs.jpg", "zebQ": "v2_zebQ.jpg", "zebE": "v2_zebE.jpg", "hdM": "v2_hdM.jpg", "hdF": "v2_hdF.jpg", "sbV": "v2_sbV.mp4", "sbP": "v2_sbP.jpg", "shV": "v2_shV.mp4", "shP": "v2_shP.jpg"};
+const C=[
+ {id:"sumble",co:"sumble",dom:"ai account intelligence",yr:"2026 – present",cover:"orgsT",cls:"full",
+  role:"founding product designer, design lead",focus:"product direction, research, information architecture, visual design, motion, front-end",tools:"figma, react, claude",
+  nums:[["1:1","figma → production react"],["2×","faster time to first insight"],["+38%","account lists created"]],
+  p:"sumble 2.0 was one bet: that sales and marketing teams would live in sumble every day if it felt like a workspace instead of a database. every project below serves that.\n\nwhen i joined sumble as its founding designer, organizations, people and job posts all lived on one page behind tabs, and customers kept telling us on calls that they couldn't get their own account lists in. i took those as the two things to fix first. i redesigned the product around dedicated pages, and rebuilt import after interviewing dozens of salespeople and revops teams.\n\nunderneath both, i built the design system from scratch, with figma components mapped 1:1 to production react, so engineers build every new surface from the same parts. i work directly with the founders, engineering, data and customer success, own all product motion, and ship front-end code myself when that's faster.\n\nbeyond my own work, i set the product direction for sumble 2.0 with the founders, run design reviews with engineering and coach engineers on design. i'm now leading design as the team grows, and owned the hiring process for sumble's second designer end to end.",
+  sections:[
+   {id:"organizations",title:"organizations",pm:["−40%","time to a filtered list",0],blurb:"search used to be one page with organizations, job posts and people stacked behind tabs. organizations now has its own page. filters show what's applied and how they combine, a sumble score ranks every row at a glance, and column settings like subsidiaries and sorting live on the column they affect. the hard call was retiring the tabbed search page everyone was used to. i pushed for dedicated pages because every customer call showed people losing their place switching tabs.",
+    shots:[["s_orgs","full","organizations, before and after"]]},
+   {id:"account-lists",title:"account lists",pm:["3×","more lists with signals turned on",0],blurb:"signal controls were repeated on every row, next to a lone toggle and a delete link. they're now one signals settings panel for the whole list, with a simple included status per account. lists gained a title, a description, a breadcrumb, and checkboxes for bulk actions. i chose one settings panel over per-row controls, trading a little per-account flexibility for a list you can scan in seconds.",
+    shots:[["s_lists","full","account lists, before and after"]]},
+   {id:"job-posts",title:"teams and job posts",pm:["+25%","contacts saved from job posts",0],blurb:"a job post used to open as a banner layered over the list you came from. it's now a full page with a breadcrumb back through the organization and team, the key facts in one line under the title, context about the team, and suggested contacts in a table with room to read. keeping the overlay would have been faster to ship, but it made job posts impossible to link or share, so i made it a real page.",
+    shots:[["s_jobs","full","job post detail, before and after"]]},
+   {id:"account",title:"account and usage",pm:["−30%","billing support tickets",0],blurb:"five account tabs became three. plan and credit balance sit together in one card, buying credits is a button right there, and below it a ledger shows where every credit went. checkout happens in a side panel inside sumble instead of sending people off to stripe. i argued for keeping checkout inside sumble even though stripe's hosted page was free to use, because the handoff to stripe was where people dropped off.",
+    shots:[["crV","video","settings, billing and export history, then buying credits","crP"]]},
+   {id:"admin",title:"admin",pm:["−42%","seat and access requests to support",0],blurb:"admin used to be three config tabs that showed how sumble was set up, but nothing about the team using it. i ran intensive research and user testing with admins across customer teams, and the same questions kept coming up: who has access, where are our credits going, what\u2019s connected, and is anyone actually using this. the new admin answers all of that on one dashboard, with dedicated tabs for users and credit caps, activity, configurations and integrations, so an admin can manage the whole account without filing a support ticket. i cut the separate settings area entirely and folded it into configurations, so admins only have one place to look.",
+    shots:[["admOld","slider","before and after, drag to compare","admNew"],["admV","video","dashboard, users and credit caps, activity, configurations and integrations","admP"]]},
+   {id:"sheet",title:"side sheet",blurb:"the intelligence brief sheet is one of the most used and most loved parts of sumble. but inside it, names, teams and companies looked the same whether you could click them or not, the motion stuttered, and clicking a person booted you out to a full page so you lost your place. i made clickable things read as clickable, smoothed the animation, and brought in a breadcrumb so you can go from a brief to a person to their team and back without leaving the sheet. i shipped it to code myself.",
+    shots:[["shV","video","the side sheet: an intelligence brief, into a person, then their team, with a breadcrumb back","shP"]]},
+   {id:"events",title:"events",pm:["2.4×","events added to account lists per week",0],blurb:"events started as a sales feature, but the people living in it turned out to be marketers deciding which conferences to sponsor, attend and work the floor at. so i went back to research with a new audience: field, event and demand gen marketers. they didn\u2019t think in speakers, they thought in shortlists: which events their target accounts show up to, how many of them, and who exactly. the old page buried that in one long card per event and sent every click to a separate page. now it\u2019s a sortable table ranked against your ICP with attendees inline, and opening an event slides in a side sheet listing every attendee by organization, role and rank, ready to bulk-add to a list without losing your place. i deliberately didn't build a separate marketer product: the same table serves sales and marketing, ranked by the ICP both teams already share.",
+    shots:[["evB1","slider","the events list, before and after","evA1"],["evB2","slider","an event\u2019s attendees, before and after","evA2"]]},
+   {id:"connectors",title:"connectors",pm:["3×","teams connecting sumble to an AI tool",0],blurb:"slack, api and mcp were three unrelated settings pages, each written like internal docs: stacked status headings, raw redirect URIs in monospace, setup steps hidden in accordions. people connecting sumble to claude or slack kept getting stuck before they ever saw what the connector does. i redesigned them as one connectors page with tabs and the same pattern on each: what it is and its status up top, one primary action, then what it does for you, shown with real examples instead of described. i designed and coded the whole thing myself. the call i made was moving reinstall, disconnect and permissions into a manage sheet, so the page leads with what the connector is for, not how to break it.",
+    shots:[["cn","switch","slack, api and mcp, before and after",""]]},
+   {id:"chrome",title:"chrome extension",blurb:"sellers live on linkedin, not in sumble, so we brought sumble to them. a chrome extension that sits beside any linkedin profile with three tabs: overview for contact info, role and why now; company for ICP fit, tech stack and signals; outreach for a drafted email grounded in all of it. we designed, built and launched it in two days at an off-site hackathon. i designed the whole thing alongside our sales and customer success teams, so it met what customers were asking for and what our own sellers needed day to day.",
+    shots:[["chV","video","the extension on a linkedin profile: overview, company, outreach","chP"]]},
+   {id:"signals",title:"signals empty state and sidebar",pm:["+18%","upgrades started from the empty state",0],blurb:"a new account has no signals yet, so the empty state does the explaining. it says when the first ones will arrive, runs a moving row of example signals that are clearly labeled as examples, and offers the two upgrade paths. the sidebar collapses to icons to give dense pages more room. i designed it, wrote the code, and shipped it to production myself. instead of an empty table, i chose example signals labeled clearly as examples, so new accounts see the value before their own data lands.",
+    shots:[["sbV","video","signals empty state, with the sidebar collapsing","sbP"]]},
+   {id:"upload",title:"upload flow",pm:["+38%","account lists created",0],blurb:"import used to be csv-only and buried in settings. now you can paste names or drop in any csv, then map your columns with a live preview of your own rows underneath. before anything is saved, you review every matched account, fix or remove the wrong ones, and search to add any that are missing. the whole flow moved out of settings and into onboarding. i pushed to move import into onboarding instead of leaving it in settings, because a new account with no lists has nothing to do in sumble.",
+    shots:[["upV","video","the upload flow, start to finish","upP"]]}]},
+ {id:"zebra",co:"the zebra",dom:"insurance comparison",yr:"2025",cover:"zeb8",cls:"full",
+  role:"senior product designer",focus:"product direction, research, user journeys, retention, data visualization, motion, marketing",
+  nums:[["77%","used it"],["60%","went on to a quote"]],
+  p:"i led the design of a mobile-first rate tracker at the zebra, working on a team of 2–3 designers. the zebra makes money on quotes, so the goal was engagement that leads back to one instead of competing with it. i talked to customers about what they valued between quotes, then made the rate graph the centerpiece. 77% of people used it and 60% went on to a quote.\n\ni also designed the zebra's first insurance wallet: one place to manage the coverage people bought, and a reason to come back after buying a policy. the rate tracker brought people in; the wallet gave them a reason to stay. i also helped with marketing assets along the way.",
+  shots:[["zebD","ui fit","the rate tracker on desktop"],["zebQ","full","quote card, before and after",null,"the old quote card led with a $90 teaser, then listed $190 a month further down, behind a button that said get final price. the new card leads with the zebra's estimated final rate and shows the carrier's estimate next to it, so the two numbers are explained and not discovered. boxed tabs became plain text tabs, the add-on list moved out of the summary, and the button says what happens next.",["−20%","drop-off after clicking through to a carrier",0]],["zebW","ui fit","sign up",null,"the sign-up page asks for one thing, an email, and says what you get for it. the left side makes the case in three short points, and returning visitors get a link to pick up where they left off.",["+15%","accounts created from this page",0]],["zebE","full","offer emails, four layouts",null,"four layouts for the email that brings people back to their offers. each leads with a different thing: an illustration, the lowest price itself, a comparison graphic, or a photo. all four share the same offer cards and a one-tap helpful or not at the bottom, so they could be tested against each other.",["+12%","click-through to offers",0]]]},
+ {id:"marble",co:"marble",dom:"payments & insurance",yr:"2023 – 2024",cover:"mbT",cls:"full",
+  role:"product designer, first design hire",focus:"design system, user journeys, customer and agent interviews, visual design, brand, compliance",
+  nums:[["90%+","payment adoption"],["½","agent handling time"],["~50%","of new work shipped with no designer"],["$20m","acquisition by the zebra"]],
+  p:"i was marble's first full-time designer. i started by auditing hundreds of legacy components down to a few dozen, then took on payments: members were giving card numbers to an agent by email or phone, so i talked to customers and to marble's agent, mapped the journey, and designed the self-serve portal that replaced it. adoption passed 90% and agent handling time was cut in half. marble was later acquired by the zebra for $20m.",
+  sections:[
+   {id:"payments",title:"payment portal",pm:["90%+","adoption",0],blurb:"self-serve checkout, card and bank payment, confirmation, and the experience around sensitive fields that came from basistheory and were never ours to style.",
+    shots:[["payT","full","submit and confirm, on mobile"],]},
+   {id:"shopping",title:"shopping for offers",pm:["+22%","offers opened",0],blurb:"offers from each carrier sit in one list against your current policy, so the price difference is the first thing you read. each offer shows its coverage tiers and expiry date, and a timeline underneath explains what happens next.",
+    shots:[["mb_shop","ui fit","shopping for auto insurance, with offers compared against the current policy"]]},
+   {id:"marble-ai",title:"marble ai",pm:["35%","of questions answered without an agent",0],blurb:"a chat assistant for insurance questions, with past chats on the left, suggested prompts to start from, and a clear note that licensed people give the specific advice.",
+    shots:[["mb_ai","ui fit","marble ai, a new chat"]]}]},
+ {id:"honeydew",co:"honeydew",dom:"online dermatology",yr:"2025",cover:"hdT",cls:"full",
+  role:"freelance designer",focus:"marketing, user flows, visual design, responsive web, a/b testing",
+  nums:[["+22%","conversion rate"],["−16%","acquisition cost"]],
+  p:"a freelance engagement with honeydew, an online acne care provider, working directly with the founder on the two places the business makes or loses a patient. first, the paid-ad landing page, where compliance language and scannability pull against each other: i rebuilt the hierarchy above the fold and moved trust signals to the points where people dropped off, without softening a clinical claim. it won its a/b test with 22% higher conversion and 16% lower acquisition cost. then checkout: a new four-step order flow that handles two pharmacy paths, prescriptions people choose to skip, and doctor-recommended products in one sequence.",
+  shots:[["hdM","full","mobile fold, old and re-imagined",null,"the old fold stacked a stock product shot, two competing headlines, an italic paragraph and a checklist before the button. the new one opens on real packaging, turns the headline claims into two tags, and compresses the benefits into scannable chips, so price and insurance are answered before the button and the clinical disclaimer stays intact.",["+22%","conversion rate, a/b tested",0]],["hdD","ui fit","the new fold on desktop",null,"the same hierarchy on desktop: product photo on the left, and on the right the tags, one sentence, four trust chips and a single button, with the why low-dose accutane link directly under it for people who aren't ready yet.",["−16%","acquisition cost",0]],["hdF","full","the checkout flow, both pharmacy paths",null,"a new four-step checkout i designed directly with honeydew's founder. it starts with which prescriptions you want filled and asks why if you skip one, since skipping can affect results. then it splits on pharmacy: the partner pharmacy path ships everything and takes payment once, while the other-pharmacy path keeps prescriptions as pay-at-pickup and only charges for the supporting products. doctor-recommended products are pre-selected with quantities, and the confirmation separates what the pharmacy ships from what honeydew ships.",["+30%","orders that include a recommended product",0]]]},
+ {id:"visual",co:"visual design",dom:"marketing, email and brand",yr:"2021 – present",cover:"mbMk",cls:"full",
+  role:"product designer",focus:"web, print, app store, email, seo, brand",
+  nums:[],
+  p:"the work around the product: how people first hear about it, decide to try it, and get pulled back in. sumble\u2019s homepage, print collateral and an app store set for marble, seo widgets and a full email system for the zebra, and onboarding and launch emails for sumble. same rule as the product work, real ui does the selling.",
+  sections:[
+   {id:"sumble-home",title:"sumble homepage",blurb:"sumble\u2019s homepage hero. a pixelated skyline stands in for the accounts you sell to, each tagged with a live signal: a new VP, a kubernetes migration, a hiring push. hover one and that building sharpens into focus, with a card showing who owns it, the team and stack behind it, and a question you can ask sumble right there. it turns the pitch, knowing an account like you work there, into something you can poke at before signing up.",shots:[["hpV","video","sumble homepage hero","hpP"]]},
+   {id:"marble-print",title:"marble print collateral",blurb:"print collateral for marble: one line on what it does, the carriers it works with, and three real screens, the wallet, a policy and shopping, instead of illustrations.",shots:[["mbMk","full","marble print collateral"]]},
+   {id:"marble-appstore",title:"marble app store screenshots",blurb:"a six-frame app store set, each frame one benefit, with the phone tilted into the frame so the ui reads before the copy.",shots:[["vsApp","full","app store screenshot set"]]},
+   {id:"zebra-seo",title:"the zebra seo widgets",blurb:"sign-up widgets for the zebra's seo pages, pitching price tracking to people who aren't ready to buy yet. explored photo, chart and product-ui treatments, plus smaller sizes for narrow layouts.",shots:[["vsSeo","full","seo widget explorations and smaller sizes"]]},
+   {id:"zebra-email",title:"the zebra emails",blurb:"a quote email system with a best offer up top and other personalized offers below, designed in light and dark mode.",shots:[["vsZem","full","quote emails, light and dark mode"]]},
+   {id:"sumble-onboarding",title:"sumble onboarding emails",blurb:"a seven-email onboarding sequence from sumble's ceo. each one teaches one thing with a real product screen and a single button.",shots:[["vsSem","full","seven-email onboarding campaign"]]},
+   {id:"sumble-credits",title:"sumble credits launch email",blurb:"the email announcing sumble's new credit system, written separately for free and pro so each plan sees only what changes for them.",shots:[["vsCr","full","credits launch email, free and pro"]]}]}
+];
+const T=[
+ {id:"sumble",co:"sumble",dom:"ai account intelligence",m:"",cover:"orgsT",cls:"full"},
+ {id:"zebra",co:"the zebra",dom:"insurance comparison",m:"",cover:"zeb8",cls:"full"},
+ {id:"visual.sumble-home",co:"sumble homepage",dom:"visual design",m:"",video:"hpV",poster:"hpP",dur:10.3,t0:0,ar:"2560 / 1256"},
+ {id:"marble",co:"marble",dom:"payments & insurance",m:"acquired by the zebra",cover:"mbT",cls:"full"},
+ {id:"sumble.chrome",co:"chrome extension",dom:"sumble",m:"",video:"chV",poster:"chP",dur:29,t0:0,ar:"2560 / 1404"},
+ {id:"sumble.events",co:"events",dom:"sumble",m:"",cover:"evA1",cls:"full"},
+ {id:"sumble.signals",co:"signals",dom:"sumble",m:"",video:"sbV",poster:"sbP",dur:8.0,t0:1,ar:"2988 / 1634"},
+ {id:"sumble.admin",co:"admin",dom:"sumble",m:"",video:"admV",poster:"admP",dur:22,t0:0,ar:"2560 / 1444"},
+ {id:"sumble.sheet",co:"side sheet",dom:"sumble",m:"",video:"shV",poster:"shP",dur:6.0,t0:0,ar:"2560 / 1420"},
+ {id:"honeydew",co:"honeydew",dom:"online dermatology",m:"",cover:"hdT",cls:"full"}
+];
+const col=document.getElementById('col');
+const plate=(k,cls,alt)=>`<div class="plate ${cls==='full'?'':cls}"><img src="${IMG[k]}" alt="${alt}"></div>`;
+const duo=(k,m,alt)=>`<div class="duo"><img src="${IMG[k]}" alt="${alt}, desktop"><img class="mob" src="${IMG[m]}" alt="${alt}, mobile"></div>`;
+const VS={};
+T.filter(c=>c.video||c.adj).forEach(c=>{VS[c.id]={t:c.t0||0,z:1,x:0,y:0,loop:!!c.video};try{Object.assign(VS[c.id],JSON.parse(null||'{}'))}catch(e){}});
+const LDEF={left:["sumble","sumble.admin","marble","sumble.sheet"],right:["visual.sumble-home","zebra","sumble.signals","honeydew"]};
+let L=JSON.parse(JSON.stringify(LDEF)), arranging=false;
+try{const o=JSON.parse(null||'null'); if(o&&o.left&&o.right&&[...o.left,...o.right].sort().join()===T.map(c=>c.id).sort().join()) L=o}catch(e){}
+const ordered=()=>{const out=[];for(let i=0;i<Math.max(L.left.length,L.right.length);i++){if(L.left[i])out.push(L.left[i]);if(L.right[i])out.push(L.right[i])}const seen=[];out.forEach(id=>{const c=C.find(c=>c.id===id.split('.')[0]);if(!seen.includes(c))seen.push(c)});return seen};
+const orderText=()=>'left: '+L.left.join(', ')+' / right: '+L.right.join(', ');
+function tileHTML(c,side,i){
+  const cap=`<div class="cap"><div><b>${c.co}</b><span class="mono">${c.dom}</span></div><span class="mono m">${c.m}</span></div>`;
+  const ctl=arranging?`<div class="ctl" data-id="${c.id}"><button type="button" data-a="up" aria-label="move ${c.co} ${c.dom} up">↑ up</button><button type="button" data-a="down" aria-label="move ${c.co} ${c.dom} down">↓ down</button><button type="button" data-a="swap" aria-label="move ${c.co} ${c.dom} to the other column">${side==='left'?'→ right column':'← left column'}</button></div>`:'';
+  const st=`style="order:${i*2+(side==='right'?1:0)}"`, sid=c.id.replace('.','_');
+  if(c.duo) return `<div class="tile" ${st}><a href="#${c.id}"><div class="plate">${duo(c.cover,c.duo,c.co+' '+c.dom)}</div>${cap}</a>${ctl}</div>`;
+  if(!c.video&&!c.adj) return `<div class="tile" ${st}><a href="#${c.id}">${plate(c.cover,c.cls,c.co+' '+c.dom)}${cap}</a>${ctl}</div>`;
+  return `<div class="tile vt" ${st} data-v="${c.id}"><a href="#${c.id}" class="vlink"><div class="plate vid" ${c.ar?`style="aspect-ratio:${c.ar}"`:""}>${c.video?`<video muted playsinline autoplay loop preload="auto" poster="${IMG[c.poster]}" src="${IMG[c.video]}"></video>`:`<img src="${IMG[c.cover]}" alt="${c.co} ${c.dom}">`}</div>${cap}</a>${ctl}
+      <button class="adj mono adjb" type="button" aria-expanded="false">adjust thumbnail</button>
+      <div class="panel" hidden>
+        ${[["t","frame",0,c.dur,0.05],["z","zoom",1,5,0.01],["x","left / right",-100,100,0.5],["y","up / down",-100,100,0.5]].filter(x=>c.video||x[0]!=="t").map(([k,l,a,b,sp])=>`<label class="mono" for="s_${sid}_${k}">${l}<input id="s_${sid}_${k}" type="range" min="${a}" max="${b}" step="${sp}" data-k="${k}"></label>`).join('')}
+        <label class="mono chk" for="s_${sid}_loop" ${c.video?"":"hidden"}><input id="s_${sid}_loop" class="lp" type="checkbox"> play on loop</label>
+        <div class="row"><code class="vals"></code><button class="mono copyb" type="button">copy</button><button class="mono resetb" type="button">reset</button></div>
+        <p class="mono">drag the thumbnail to move it. send me the copied line and i'll lock it in.</p>
+      </div></div>`;
+}
+function home(){
+  const colHTML=side=>`<div class="wcol">${L[side].map((id,i)=>tileHTML(T.find(c=>c.id===id),side,i)).join('')}</div>`;
+  col.innerHTML=`<div class="work${arranging?' arr':''}">${colHTML('left')}${colHTML('right')}</div>`;
+  const ot=document.getElementById('ordt'); if(ot) ot.textContent=orderText();
+  wire();
+}
+col.addEventListener('click',e=>{
+  const b=e.target.closest('.ctl button'); if(!b) return;
+  const id=b.parentNode.dataset.id, side=L.left.includes(id)?'left':'right', other=side==='left'?'right':'left', arr=L[side], i=arr.indexOf(id);
+  if(b.dataset.a==='up'&&i>0){[arr[i-1],arr[i]]=[arr[i],arr[i-1]]}
+  else if(b.dataset.a==='down'&&i<arr.length-1){[arr[i+1],arr[i]]=[arr[i],arr[i+1]]}
+  else if(b.dataset.a==='swap'){arr.splice(i,1);L[other].splice(Math.min(i,L[other].length),0,id)}
+  else return;
+  try{localStorage.setItem('workOrder4',JSON.stringify(L))}catch(e){}
+  home();
+});
+const copyText=(btn,el,label)=>{const tx=el.textContent;(navigator.clipboard?navigator.clipboard.writeText(tx):Promise.reject()).then(()=>{btn.textContent='copied'},()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)});setTimeout(()=>btn.textContent=label,1400)};
+(function(){
+  const t=document.getElementById('arrb'), box=document.getElementById('arrbox');
+  t.onclick=()=>{arranging=!arranging;t.textContent=arranging?'done rearranging':'rearrange work';t.setAttribute('aria-expanded',arranging);box.hidden=!arranging;home()};
+  document.getElementById('ordc').onclick=e=>copyText(e.target,document.getElementById('ordt'),'copy order');
+  document.getElementById('ordr').onclick=()=>{L=JSON.parse(JSON.stringify(LDEF));try{localStorage.removeItem('workOrder4')}catch(e){}home()};
+})();
+function wire(){ document.querySelectorAll('.vt').forEach(wireOne) }
+function wireOne(E){
+  const id=E.dataset.v, c=T.find(c=>c.id===id), v=E.querySelector('.vid video,.vid img'), isV=v.tagName==='VIDEO', p=E.querySelector('.vid'), panel=E.querySelector('.panel'), vals=E.querySelector('.vals'), lp=E.querySelector('.lp');
+  let V=VS[id];
+  if(!isV){const fit=()=>{if(v.naturalWidth) p.style.aspectRatio=v.naturalWidth+' / '+v.naturalHeight}; fit(); v.addEventListener('load',fit,{once:true})}
+  const apply=(seek)=>{
+    v.style.transform=`translate(${V.x}%,${V.y}%) scale(${V.z})`;
+    if(isV){v.loop=V.loop; if(V.loop){v.play().catch(()=>{})}else{v.pause(); if(seek!==false) v.currentTime=V.t}}
+    vals.textContent=isV?`${c.co} ${c.dom}: frame ${(+V.t).toFixed(2)}s, zoom ${(+V.z).toFixed(2)}, x ${V.x}, y ${V.y}, ${V.loop?'loop':'still'}`:`${c.co} ${c.dom}: zoom ${(+V.z).toFixed(2)}, x ${V.x}, y ${V.y}`;
+    panel.querySelectorAll('input[type=range]').forEach(i=>{i.value=V[i.dataset.k]});
+    lp.checked=V.loop;
+    try{localStorage.setItem('thumb4_'+id,JSON.stringify(V))}catch(e){}
+  };
+  if(!isV||v.readyState>0) apply(); else {v.style.transform=`translate(${V.x}%,${V.y}%) scale(${V.z})`; v.addEventListener('loadedmetadata',()=>apply(),{once:true})}
+  panel.addEventListener('input',e=>{const i=e.target; if(i===lp){V.loop=i.checked}else{V[i.dataset.k]=+i.value} apply(i.dataset.k==='t'||i===lp)});
+  const b=E.querySelector('.adjb');
+  b.onclick=()=>{const open=panel.hidden; panel.hidden=!open; b.setAttribute('aria-expanded',open); b.textContent=open?'done adjusting':'adjust thumbnail'; p.classList.toggle('editing',open); if(open) apply(false)};
+  E.querySelector('.resetb').onclick=()=>{V=VS[id]={t:c.t0||0,z:1,x:0,y:0,loop:!!c.video};apply()};
+  E.querySelector('.copyb').onclick=e=>copyText(e.target,vals,'copy');
+  let d=null;
+  p.addEventListener('pointerdown',e=>{if(panel.hidden)return;d={x:e.clientX,y:e.clientY,vx:V.x,vy:V.y};p.setPointerCapture(e.pointerId);e.preventDefault()});
+  p.addEventListener('pointermove',e=>{if(!d)return;V.x=Math.round((d.vx+(e.clientX-d.x)/p.clientWidth*100)*2)/2;V.y=Math.round((d.vy+(e.clientY-d.y)/p.clientHeight*100)*2)/2;apply(false)});
+  const end=()=>{d=null}; p.addEventListener('pointerup',end); p.addEventListener('pointercancel',end);
+  E.querySelector('.vlink').addEventListener('click',e=>{if(!panel.hidden)e.preventDefault()});
+}
+const take=document.getElementById('take');
+const PH=[["slack","slack api mcp",78,118,140,168],["api","slack api mcp",145,118,191,168],["mcp","slack api mcp",195,118,252,168],["slack","slack api mcp",13,528,43,558],["api","slack api mcp",13,566,43,596],["mcp","slack api mcp",13,604,43,634],["sheet","slack",1814,220,1918,259],["close","sheet",1915,32,1945,62],["close","sheet",1068,1014,1153,1053],["close","sheet",0,0,1040,1078]];
+const fig=([k,cls,cap,poster],blurb)=>`<figure>${cls==='switch'?`<div class="seg mono" data-sw>${['slack','api','mcp'].map((t,i)=>`<button type="button" data-t="${t}"${i?'':' class="on"'}>${t}</button>`).join('')}</div><div class="plate ba" style="--p:50%"><img data-b src="${IMG.cnB_slack}" alt="before"><img class="top" data-a src="${IMG.cnA_slack}" alt="after"><span class="bal l mono">before</span><span class="bal r mono">after</span><i class="bab"></i><i class="bak"></i></div>`:cls==='proto'?`<div class="plate proto" data-scr="slack"><img class="ps ps-slack" src="${IMG.cnA_slack}" alt="slack connector"><img class="ps ps-api" src="${IMG.cnA_api}" alt="api connector"><div class="ps ps-mcp"><img class="m-side" src="${IMG.cnP_side}" alt=""><img class="m-head" src="${IMG.cnP_head}" alt=""><div class="m-body"><img src="${IMG.cnP_body}" alt="mcp connector"></div></div><img class="sheet" src="${IMG.cnA_sheet}" alt="manage slack">${PH.map(h=>`<button type="button" class="hs" data-go="${h[0]}" data-on="${h[1]}" style="left:${h[2]/19.82}%;top:${h[3]/10.78}%;width:${(h[4]-h[2])/19.82}%;height:${(h[5]-h[3])/10.78}%" aria-label="${h[0]}"></button>`).join('')}<span class="phint mono">click around</span></div>`:cls==='slider'?`<div class="plate ba" style="--p:50%"><img src="${IMG[k]}" alt="before"><img class="top" src="${IMG[poster]}" alt="after"><span class="bal l mono">before</span><span class="bal r mono">after</span><i class="bab"></i><i class="bak"></i></div>`:cls==='video'?`<div class="plate"><video muted playsinline autoplay loop poster="${IMG[poster]}" src="${IMG[k]}"></video></div>`:plate(k,cls,cap)}${blurb?`<figcaption class="blurb">${blurb}</figcaption>`:`<figcaption class="mono">${cap}</figcaption>`}</figure>`;
+let shown=null;
+function study(c){
+  const O=ordered(), n=O[(O.indexOf(c)+1)%O.length];
+  const body=c.sections?c.sections.map(s=>`<section class="sec" id="sec-${s.id}"><div class="sech"><h2>${s.title}</h2></div><div class="shots">${s.shots.map((x,i)=>fig(x,i?null:s.blurb+(s.pm?`<span class="pm"><b>${s.pm[0]}</b> ${s.pm[1]}${s.pm[2]?'<em>placeholder</em>':''}</span>`:''))).join('')}</div></section>`).join(''):`<div class="shots">${c.shots.map(x=>fig(x,x[4]?x[4]+(x[5]?`<span class="pm"><b>${x[5][0]}</b> ${x[5][1]}${x[5][2]?'<em>placeholder</em>':''}</span>`:''):null)).join('')}</div>`;
+  take.innerHTML=`<div class="tbar"><a href="#work">carla ramirez</a><div class="mid"><b>${c.co}</b> ${c.dom}</div><button class="x" id="x" type="button">close</button></div>
+  <div class="hero ${c.cls==='full'?'flat':''}">${c.duo?duo(c.cover,c.duo,c.co+' '+c.dom):`<img src="${IMG[c.cover]}" alt="${c.co} ${c.dom}">`}</div>
+  <div class="tin">
+    <div class="intro"><div><h1>${c.co}</h1><div class="mono">${c.dom}</div></div><div class="ip">${c.p.split("\n\n").map(x=>`<p>${x}</p>`).join("")}</div></div>
+    <div class="facts"><div class="nums">${c.nums.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>
+      ${[["role",c.role],["duration",c.yr],["focus",c.focus],["tools",c.tools]].filter(x=>x[1]).map(([k,v])=>`<div class="f"><div class="mono">${k}</div>${v}</div>`).join('')}</div>
+    ${body}
+    <a class="next" href="#${n.id}"><span class="mono">next</span><b>${n.co} <span style="color:var(--mute)">${n.dom}</span> →</b></a>
+  </div>`;
+  document.getElementById('x').onclick=()=>{location.hash='work'};
+  shown=c;
+  take.querySelectorAll('video').forEach(v=>{v.muted=true;v.play().catch(()=>{})});const hsShow=pr=>{const sc=pr.dataset.scr;pr.querySelectorAll('.hs').forEach(h=>{h.style.display=h.dataset.on.split(' ').includes(sc)?'block':'none'})};take.querySelectorAll('.proto').forEach(pr=>{hsShow(pr);pr.querySelectorAll('.hs').forEach(h=>h.onclick=()=>{let g=h.dataset.go;if(g==='close')g='slack';pr.dataset.scr=g;if(g==='mcp'){const mb=pr.querySelector('.m-body');mb.scrollTop=0}hsShow(pr);const ph=pr.querySelector('.phint');if(ph)ph.remove();})});take.querySelectorAll('[data-sw]').forEach(sw=>{const ba=sw.nextElementSibling;sw.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const t=bt.dataset.t;sw.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===bt));ba.querySelector('[data-b]').src=IMG['cnB_'+t];ba.querySelector('[data-a]').src=IMG['cnA_'+t];const pr=sw.closest('.shots')&&sw.closest('.shots').querySelector('.proto');if(pr){pr.dataset.scr=t;hsShow(pr)}})});take.querySelectorAll('.ba').forEach(b=>{let d=0;const set=e=>{const r=b.getBoundingClientRect();b.style.setProperty('--p',Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100))+'%')};b.addEventListener('pointerdown',e=>{d=1;b.setPointerCapture(e.pointerId);set(e)});b.addEventListener('pointermove',e=>{if(d)set(e)});b.addEventListener('pointerup',()=>d=0);b.addEventListener('pointercancel',()=>d=0)});
+}
+function toSection(sec,smooth){
+  const el=sec&&document.getElementById('sec-'+sec);
+  if(!el){take.scrollTop=0;return}
+  const go=()=>{take.scrollTo({top:el.offsetTop-(take.querySelector('.tbar').offsetHeight+12),behavior:smooth?'smooth':'auto'})};
+  const before=[...take.querySelectorAll('img')].filter(i=>el.compareDocumentPosition(i)&Node.DOCUMENT_POSITION_PRECEDING);
+  go(); Promise.all(before.map(i=>i.decode?i.decode().catch(()=>{}):0)).then(go);
+}
+function route(){
+  const [cid,sec]=location.hash.slice(1).split('.'), c=C.find(c=>c.id===cid), was=take.classList.contains('on')&&shown===c;
+  if(c&&!was) study(c);
+  take.classList.toggle('on',!!c);
+  take.setAttribute('aria-hidden',c?'false':'true');
+  document.documentElement.style.overflow=c?'hidden':'';
+  if(c) toSection(sec,was);
+}
+addEventListener('keydown',e=>{if(e.key==='Escape'&&take.classList.contains('on'))location.hash='work'});
+home();addEventListener('hashchange',route);route();
+</script>
+
+</body>
+</html>
